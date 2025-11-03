@@ -8,6 +8,10 @@
 
 CyberMCP is a Model Context Protocol (MCP) server that enables AI agents to perform comprehensive security testing on backend APIs. It provides 14 specialized security tools and 10 resources for identifying vulnerabilities like authentication bypass, injection attacks, data leakage, and security misconfigurations.
 
+<a href="https://glama.ai/mcp/servers/@ricauts/CyberMCP">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@ricauts/CyberMCP/badge" alt="CyberMCP MCP server" />
+</a>
+
 ## 🚀 Quick Start
 
 ```bash
@@ -140,4 +144,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **🔒 Secure your APIs with AI-powered testing!**
 
-*For support and questions, please [create an issue](https://github.com/your-username/CyberMCP/issues).* 
+*For support and questions, please [create an issue](https://github.com/your-username/CyberMCP/issues).*
